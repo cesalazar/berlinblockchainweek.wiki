@@ -1,5 +1,3 @@
-# Contributing
-
 There are two ways to include new pages/events; one being a bit more complex (requires software installation and basic command line usage) than the other, but offering the advantage of rendering the changes on the browser, on real-time.
 
 ## The _"hard"_ way
