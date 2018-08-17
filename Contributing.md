@@ -16,6 +16,11 @@ After installing, or checking if git and Node.js are installed, the fun begins:
   1. After you decide you're done with the changes, commit your changes either using your git app (GitHub Desktop, Sourcetree, etc) or on the command line: `git add . && git commit`. _Please_ write a _short_ meaningful and descriptive message for your commit, for example: `Add My Cool Conference event`. In the case of the command line, your text editor should open automatically, just write your commit message, save it, and close the editor.
   1. Make a pull request: get to `https://github.com/cesalazar/berlinblockchainweek`, click `Pull requests` (under the name of the project), and then click the green `New pull request` button, select your repository on the right side, and click `Create pull request`. Fill in the details and submit.
 
-## The _easy_ way
+## The _easy_ (for you, not for me!) way
 
-Under planning.
+If you want to submit an event:
+  1. Open a [new issue](https://github.com/cesalazar/berlinblockchainweek/issues/new).
+  1. **Read** the instructions on the body of the issue.
+  1. Fill in the details, without removing any line that is not a comment (the comments/annotations start with a `#`).
+  1. Please double check your indentation, spaces, and anything else that wouldn't stick to the instructions.
+  1. Submit the issue and sit tight... Your event will be published soon™.   
